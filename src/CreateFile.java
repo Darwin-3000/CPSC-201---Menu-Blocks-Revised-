@@ -49,8 +49,9 @@ public class CreateFile {
                 block.write(file);
             }
             
-            System.out.println("File created with " + last.length + " blocks in linked list");
+            System.out.println("File created with " + last.length + " blocks");
             System.out.println("Block size: " + Block.size() + " bytes");
+            System.out.println("Header at 0-15, First block at 16");
         }
         catch( IOException e )
         {
